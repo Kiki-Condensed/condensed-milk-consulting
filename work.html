@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Work — Condensed Milk</title>
+<title>My Work — Condensed Milk</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=Syne:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700;1,800&family=JetBrains+Mono:wght@400;500&display=swap">
 
 <style>
@@ -68,7 +68,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -82,7 +82,7 @@ body {
   position: absolute; top: -100%; left: 1rem;
   padding: 0.5rem 1.25rem;
   background: var(--text); color: var(--bg);
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.875rem;
+  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem;
   border-radius: 0 0 10px 10px; text-decoration: none; z-index: 9999; transition: top 0.1s;
 }
 .skip-link:focus { top: 0; }
@@ -107,16 +107,17 @@ nav {
 }
 .nav-right { display: flex; align-items: center; gap: 1.25rem; }
 .nav-link {
-  font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 0.9rem;
+  font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 1rem;
   color: var(--text-muted); text-decoration: none;
   transition: color 0.15s; white-space: nowrap;
 }
-.nav-link:hover { color: var(--accent-text); }
-.nav-link.active { font-weight: 700; color: var(--accent-text); }
+.nav-link { padding-block: 0.5rem; }
+.nav-link:hover { color: var(--accent-text); text-decoration: underline; text-underline-offset: 0.3em; }
+.nav-link.active { font-weight: 700; color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 0.4rem;
   background: #FFB3CF; color: #3A0A2A;
-  font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 0.9rem;
+  font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1rem;
   padding: 0.55rem 1.25rem; border-radius: 999px; text-decoration: none;
   transition: background 0.15s, transform 0.15s; white-space: nowrap; letter-spacing: 0.01em;
 }
@@ -149,7 +150,7 @@ nav {
   color: var(--text);
 }
 .page-subtitle {
-  font-size: 1rem;
+  font-size: 1.125rem;
   color: var(--text-muted);
   max-width: 58ch;
   line-height: 1.65;
@@ -162,7 +163,7 @@ nav {
 .work-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.25rem;
+  gap: 1.5rem;
 }
 
 /* ── card ── */
@@ -179,7 +180,7 @@ nav {
 .wc-top {
   background: transparent;
   border-bottom: 1px solid var(--card-divider);
-  padding: 1.25rem 1.5rem;
+  padding: 1.5rem 1.625rem 1.25rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -187,7 +188,7 @@ nav {
 
 .wc-title {
   font-family: 'Syne', sans-serif;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   font-weight: 700;
   line-height: 1.3;
   color: var(--card-result);
@@ -196,7 +197,7 @@ nav {
 
 .wc-situation-label {
   font-family: 'Nunito', sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -206,7 +207,7 @@ nav {
 .wc-headline {
   font-family: 'Nunito', sans-serif;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
   line-height: 1.55;
   color: var(--card-text);
 }
@@ -214,7 +215,7 @@ nav {
 .wc-mid {
   background: transparent;
   border-bottom: 1px solid var(--card-divider);
-  padding: 1.125rem 1.5rem;
+  padding: 1.25rem 1.625rem;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -223,7 +224,7 @@ nav {
 
 .wc-bot {
   background: transparent;
-  padding: 1.125rem 1.5rem;
+  padding: 1.25rem 1.625rem;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -231,7 +232,7 @@ nav {
 
 .wc-label {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
+  font-size: 0.875rem;
   font-weight: 500;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -239,13 +240,13 @@ nav {
 }
 
 .wc-text {
-  font-size: 0.875rem;
+  font-size: 1rem;
   color: var(--card-text-muted);
   line-height: 1.7;
 }
 
 .wc-list {
-  font-size: 0.875rem;
+  font-size: 1rem;
   color: var(--card-text-muted);
   line-height: 1.7;
   padding-left: 1.1rem;
@@ -254,7 +255,7 @@ nav {
 
 .wc-result-text {
   font-family: 'Nunito', sans-serif;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--card-result);
   line-height: 1.6;
@@ -274,16 +275,23 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
   gap: 0.4rem;
   text-align: center;
 }
-.footer-copy { font-size: 0.875rem; color: var(--text-muted); }
+.footer-copy { font-size: 1rem; color: var(--text-muted); }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
 }
 
 /* phones: name on top, menu links underneath */
-@media (max-width: 640px) {
+@media (max-width: 680px) {
+  nav { position: static; }
+  html { scroll-padding-top: 1rem; }
   .nav-inner { flex-wrap: wrap; justify-content: center; row-gap: 0.6rem; }
-  .nav-right { gap: 1rem; }
+  .nav-right { gap: 0.25rem 1rem; flex-wrap: wrap; justify-content: center; }
+}
+@media (max-width: 360px) {
+  .nav-right { column-gap: 0.7rem; }
+  .nav-cta { padding-inline: 0.9rem; }
 }
 </style>
 </head>
@@ -294,12 +302,12 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
 <nav aria-label="Main navigation">
   <div class="container nav-inner">
     <a href="/condensed-milk-consulting/" class="wordmark" aria-label="Condensed Milk — home">
-      <span class="wordmark-brand">✿ Condensed Milk</span>
+      <span class="wordmark-brand"><span aria-hidden="true">✿</span> Condensed Milk</span>
     </a>
     <div class="nav-right">
       <a href="/condensed-milk-consulting/about.html" class="nav-link">About Me</a>
-      <a href="/condensed-milk-consulting/work.html" class="nav-link active">My Work</a>
-      <a href="/condensed-milk-consulting/#contact" class="nav-cta">Let's talk ✦</a>
+      <a href="/condensed-milk-consulting/work.html" class="nav-link active" aria-current="page">My Work</a>
+      <a href="/condensed-milk-consulting/#contact" class="nav-cta">Let's talk <span aria-hidden="true">✦</span></a>
     </div>
   </div>
 </nav>
@@ -553,7 +561,7 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
 
 <footer>
   <div class="container footer-inner">
-    <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.9rem;color:var(--accent-text);background:linear-gradient(90deg,var(--grad-mark-a),var(--grad-mark-b));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" aria-label="Condensed Milk">✿ Condensed Milk</span>
+    <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--accent-text);background:linear-gradient(90deg,var(--grad-mark-a),var(--grad-mark-b));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;"><span aria-hidden="true">✿</span> Condensed Milk</span>
     <span class="footer-copy">© 2026 Kiki Almonte · New York City</span>
   </div>
 </footer>
