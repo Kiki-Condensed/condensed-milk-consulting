@@ -185,13 +185,13 @@ nav {
   gap: 0.5rem;
 }
 
-.cs-platform {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--card-label);
+.wc-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--card-result);
+  margin-bottom: 0.25rem;
 }
 
 .wc-situation-label {
@@ -243,6 +243,14 @@ nav {
   color: var(--card-text-muted);
   line-height: 1.7;
 }
+
+.wc-list {
+  font-size: 0.875rem;
+  color: var(--card-text-muted);
+  line-height: 1.7;
+  padding-left: 1.1rem;
+}
+.wc-list li + li { margin-top: 0.35rem; }
 
 .wc-result-text {
   font-family: 'Nunito', sans-serif;
@@ -303,258 +311,231 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
     <div class="container">
       <div class="work-grid">
 
-        <!-- Card 1: old card-2 — Sign-in sheets -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Apps Script · Salesforce</span>
+            <h2 class="wc-title">Event registration</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Someone was manually creating sign-in sheets for every event — the morning of.</p>
+            <p class="wc-headline">Events lived in Salesforce, but the website had its own separate list. Every change had to be made twice.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A Google Apps Script system that queries Salesforce every night for the next day's events, generates a formatted Excel spreadsheet and a branded print-ready PDF, then emails both to the right people automatically. Temporary Sheets are created for export and immediately trashed so nothing accumulates in Drive.</p>
+            <p class="wc-text">A website calendar that automatically stays up to date with Salesforce. People can register, pay, cancel or join a waitlist on their own, and every email, from confirmation to follow-up, is automated.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Zero manual sign-in sheet creation. Zero forgotten sheets. Zero morning scramble.</p>
+            <p class="wc-result-text">Staff enter an event once, and registration mostly runs without them.</p>
           </div>
         </article>
 
-        <!-- Card 2: old card-3 — Zoom + Salesforce -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Salesforce · Zoom</span>
+            <h2 class="wc-title">Zoom attendance</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Zoom had the attendance data. Salesforce had the registrations. They never talked to each other.</p>
+            <p class="wc-headline">Salesforce had the list of who registered. Zoom had the list of who showed up. Nothing connected the two.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A full Apex event management system: automated registration, cancellation, waitlist, reminder, post-event survey, and resource emails across two event programs, each with its own email template family. Real-time seat tracking rolled up to Opportunities. Zoom API integration that creates meetings, syncs who actually attended, and catches recording viewers after the fact via a nightly batch. Native ICS calendar invites and Google Calendar links attached to every registration and reminder email.</p>
+            <p class="wc-text">A connection that automatically moves information between the two: who's registered, who attended, and who watched the recording later.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">One source of truth for attendance. No manual emails, no manual cross-referencing, no forgotten Zoom links.</p>
+            <p class="wc-result-text">Staff can see who registered, who came and who watched later, all in one place.</p>
           </div>
         </article>
 
-        <!-- Card 3: old card-6 — Resource library -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">WordPress · Google Drive · Salesforce</span>
+            <h2 class="wc-title">Event prep</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Members couldn't self-serve. Staff was fielding the same "can you send me that resource?" emails on repeat.</p>
+            <p class="wc-headline">Every event needed the same prep, and staff had to put it together manually each time.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A WordPress plugin wiring together Google OAuth, Salesforce, and Google Drive. Members sign in with their school email, the system verifies their membership tier in Salesforce, and they browse a grade-band-filtered resource library pulling files directly from Google Drive — all without touching staff. Every login and download is logged via webhook.</p>
+            <p class="wc-text">A system that automatically emails presenters, reminds staff of the event, sets up a folder for materials, and makes the sign-in sheet. Slides introducing the event and its presenter are made from a template that fills in the details, so every set is custom with just one click.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Self-service for 280+ member schools. Staff spends less time answering the same requests.</p>
+            <p class="wc-result-text">Everything is ready before the day of the event, and staff don't have to remember to do it.</p>
           </div>
         </article>
 
-        <!-- Card 4: old card-1 — AI chatbots -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">AI · Claude</span>
+            <h2 class="wc-title">Forms and feedback</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Teachers were spending planning time decoding government standards documents that took expertise just to navigate.</p>
+            <p class="wc-headline">Forms were in a separate tool that was a pain to set up, and the answers didn't always end up in the right place in Salesforce.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">Two AI chatbots that turn dense NYSED frameworks into plain-language answers. Collabby handles ELA standards, WIDA proficiency correlations, and bilingual resources for Spanish-speaking newcomers. The ALDS chatbot handles the Academic and Linguistic Demands framework, helping teachers understand the specific linguistic demands of individual standards. Both are fully WCAG-accessible and branded. Built on Claude with prompt caching, deployed on Netlify.</p>
+            <p class="wc-text">Forms connected directly to Salesforce, so every answer is automatically saved where it belongs. For event feedback, each person gets their own page listing the sessions they attended. Once they give feedback on one, its resources and recording open up right there, and a copy is automatically emailed to them.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Teachers get answers in seconds instead of hunting through PDFs.</p>
+            <p class="wc-result-text">People have a reason to finish the survey, and staff don't have to send out materials or track down answers.</p>
           </div>
         </article>
 
-        <!-- Card 5: old card-9 — Common App -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Apps Script · Salesforce</span>
+            <h2 class="wc-title">Membership tracking</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Each year, staff manually created a data collection spreadsheet for every school network — pre-filling it with campus data from Salesforce and emailing it to the right contacts. Dozens of networks, done by hand.</p>
+            <p class="wc-headline">Every membership came with a set number of event seats and support hours, and staff kept count in spreadsheets.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A Google Apps Script system attached to an admin Google Sheet. Each row represents a network. A button pulls that network's campus data from Salesforce, generates a pre-filled spreadsheet, shares it with the listed contacts, and sends them the link — all in one step. Built to rerun safely: it checks for an existing sheet before creating a new one.</p>
+            <p class="wc-text">A system in Salesforce that automatically tracks what each school has used, alerts staff when a school hits its limit, and resets for the new year.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">What took hours of manual work each year now runs in seconds per network.</p>
+            <p class="wc-result-text">Staff always know where each school stands, and reports for finance take one click.</p>
           </div>
         </article>
 
-        <!-- Card 6: old card-10 — LW sync -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Apps Script · LearnWorlds · Salesforce</span>
+            <h2 class="wc-title">Member dashboard</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">The learning platform had no idea which users were active members. Access was managed by hand.</p>
+            <p class="wc-headline">Members weren't sure what their membership included or how much of it they had used, so they had to email staff to find out.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A sync system running on three schedules: a daily light pass for same-day membership changes, a weekly sweep for new users, and a monthly full reconciliation. Domain-based lookup automatically matches users to their school's membership tier in Salesforce — no manual mapping required.</p>
+            <p class="wc-text">A member dashboard on the website. People sign in with their school email, and the dashboard automatically recognizes their school and its membership from that address. They can see what they've used, what's still available, their upcoming events and their resources.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Membership changes in Salesforce reflect in the LMS within 24 hours, with no manual intervention.</p>
+            <p class="wc-result-text">Members at over 150 schools can see exactly what they have, and staff spend less time answering the same questions.</p>
           </div>
         </article>
 
-        <!-- Card 7: old card-8 — Onsite PD feedback -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Salesforce · FormAssembly</span>
+            <h2 class="wc-title">Dashboards and trends</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Feedback from in-person professional development sessions arrived in a form and had to be manually sorted before it was usable.</p>
+            <p class="wc-headline">The data was all in Salesforce, but seeing the bigger picture meant running several reports and comparing them manually.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">FormAssembly connected to custom Salesforce objects. An Apex trigger automatically matches each submission to the correct parent session by school and date — creating the session record if it doesn't exist yet. A Lightning Web Component on the session record lets staff download all feedback as a formatted CSV with one click. Duplicate submissions are handled via an external ID upsert.</p>
+            <p class="wc-text">Dashboards that show trends in one place:</p>
+            <ul class="wc-list">
+              <li><strong>Events:</strong> registrations, attendance and cancellations by topic, day, time, location and who's coming, compared with the year before.</li>
+              <li><strong>Members:</strong> who's using their membership and who isn't, who renewed, upgraded or left, and which non-members keep coming to events.</li>
+            </ul>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Feedback arrives already organized. No manual sorting, no spreadsheet gymnastics.</p>
+            <p class="wc-result-text">Staff can plan events around what people actually show up for, reach out to members before they leave, and spot schools that might want to join.</p>
           </div>
         </article>
 
-        <!-- Card 8: old card-13 — SF calendar -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">WordPress · Salesforce</span>
+            <h2 class="wc-title">Keeping Salesforce clean</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Events lived in Salesforce but the member portal had no calendar. Staff were maintaining two separate event lists to keep the website current.</p>
+            <p class="wc-headline">Years of data entry and staff turnover left duplicate contacts, emails that no longer worked, and people listed at schools they had left.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A WordPress calendar that pulls event data directly from Salesforce. Events are entered once in Salesforce and appear on the member portal automatically — no second step, no copy-pasting, no risk of the two getting out of sync.</p>
+            <p class="wc-text">A big cleanup first, then automatic checks so the mess doesn't come back. Salesforce now automatically merges duplicates, fixes typos in email addresses, matches people to the right school, and flags emails that stop working.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">One place to manage events. The website stays current automatically.</p>
+            <p class="wc-result-text">Staff can trust that they're reaching the right person, and nobody has to set aside time for cleanup.</p>
           </div>
         </article>
 
-        <!-- Card 9: old card-4 — Events dashboard -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Salesforce · Visualforce</span>
+            <h2 class="wc-title">Making Salesforce simpler and safer</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Event data lived in Salesforce but there was no way to see trends, compare years, or understand what was working.</p>
+            <p class="wc-headline">After years of changes, Salesforce was cluttered and confusing. People could see things they didn't need, including information they shouldn't have had access to, and old automations were still running in the background.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A Visualforce dashboard with 8 analysis tabs: overview key metrics, by event type, by topic, by day of week, by time of day, by venue, by grade band, and by member role. Year-over-year comparison on every tab. Filters by full year, fall, or spring semester. Rate badges surface attendance trends at a glance.</p>
+            <p class="wc-text">A full review of who could see what and what was still running. I set it up so each person only sees what they need for their job, removed what wasn't being used, and added automatic alerts for when something breaks.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Program staff can see what's working and report on impact — without pulling a single Salesforce report.</p>
+            <p class="wc-result-text">Salesforce is easier for staff to use, private information is better protected, and problems get caught early.</p>
           </div>
         </article>
 
-        <!-- Card 10: old card-5 — Membership dashboard -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Salesforce · Visualforce</span>
+            <h2 class="wc-title">Organizing a shared drive</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">There was no way to quickly see which members needed attention — over seats, lapsed, or downgraded — without running multiple reports by hand.</p>
+            <p class="wc-headline">The shared drive had more than 20,000 files built up over the years. There were duplicates, outdated resources, confusing names, and links and shortcuts that went nowhere.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A Visualforce dashboard showing the full membership picture: members over their seat allocation flagged with which programs they exceeded, lapsed and downgraded members with year-over-year comparison, and individual member detail views with seat utilization bars, note history, contact info, and event attendance. Includes a non-member prospects section showing organizations that attended events without a membership. Owner assignments are editable inline.</p>
+            <p class="wc-text">First, tools that search the drive for duplicates, empty folders and broken links. Then a full reorganization: I reviewed what was still useful, archived or deleted what wasn't, and gave files and folders clear names and a place that makes sense. Scripts handled the big jobs, like automatically renaming more than 12,000 shortcuts, and links were updated so they still work.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Staff can see who needs attention and act from one screen.</p>
+            <p class="wc-result-text">Staff can find what they need and know it's current, and educators don't open a resource to find a broken link.</p>
           </div>
         </article>
 
-        <!-- Card 11: old card-12 — Data quality -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Salesforce</span>
+            <h2 class="wc-title">Connecting separate systems</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Years of data entry and staff turnover left a Salesforce org with duplicate contacts, bouncing addresses, and records linked to schools people had long since left.</p>
+            <p class="wc-headline">Email groups and online course accounts weren't connected to Salesforce. Staff had to add and remove people from email groups manually, and when a school's membership changed, they had to update its course accounts manually too.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A suite of scheduled data quality tools: a monthly duplicate merge batch with 7 matching rules (including fuzzy name matching and edit-distance typo detection on email domains); a nightly domain batch that catches email domain typos and alerts on unknown domains; a twice-yearly MX record check that flags contacts at dead email domains before they bounce; and an inbound email service that parses forwarded bounce-back emails and marks the right contact automatically.</p>
+            <p class="wc-text">Connections that keep everything matched automatically. When someone signs up for the course site, they're added to Salesforce and their account gets their school's membership level. If that level changes, their account is updated the next day. When someone joins or leaves an email group, Salesforce and the group are both updated right away.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">The contact database stays clean without manual audits. Bad email addresses get caught before they cause problems.</p>
+            <p class="wc-result-text">People get the right access and the right emails without having to ask, and staff only have to update things in one place.</p>
           </div>
         </article>
 
-        <!-- Card 12: old card-7 — Educator tools -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">WordPress</span>
+            <h2 class="wc-title">Google Sheets updating the website</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Two complex educator workflows — ELL student identification and Regents transcript review — required navigating lengthy frameworks and doing checks by hand.</p>
+            <p class="wc-headline">Staff who don't use WordPress needed a way to keep parts of the website current.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">Two interactive tools inside the member portal. The ELL identification tool guides educators step-by-step through the identification process for individual students, referencing the appropriate NYSED criteria at each stage. The Regents transcript audit tool helps staff review student transcripts against graduation requirements interactively, flagging gaps automatically.</p>
+            <p class="wc-text">A setup where parts of the website pull their content from Google Sheets. Staff can add a book to the reading lists, feature an article by an educator, or mark which grades a resource is for, all by filling in a row in a spreadsheet. Book covers are found automatically.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Complex compliance workflows that required expertise to navigate become guided processes anyone on the team can follow.</p>
+            <p class="wc-result-text">Staff can update the website from a spreadsheet they already know how to use, without a WordPress login.</p>
           </div>
         </article>
 
-        <!-- Card 13: old card-11 — Google Groups sync -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Apps Script · Salesforce</span>
+            <h2 class="wc-title">A chatbot for teachers</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">Google Groups membership had to be manually updated whenever someone's access changed in Salesforce.</p>
+            <p class="wc-headline">New York City schools started using WIDA, a new set of standards for students learning English. The change was confusing, and teachers weren't sure how it fit with the standards they already used.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A sync that keeps Google Groups membership aligned with Salesforce data automatically — no manual adds or removes needed when someone joins, leaves, or changes programs.</p>
+            <p class="wc-text">A chatbot that helps teachers make sense of it. They say what grade and lesson they're teaching, and it shows them how the new standards connect to what they already teach and what language their students will need.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Group membership stays accurate without anyone manually managing it.</p>
+            <p class="wc-result-text">Teachers can get an answer while they're planning, adjust to the change with less confusion, and better support students learning English.</p>
           </div>
         </article>
 
-        <!-- Card 14: old card-14 — LW reporting -->
         <article class="work-card">
           <div class="wc-top">
-            <span class="cs-platform">Apps Script · LearnWorlds</span>
+            <h2 class="wc-title">Tools for educators</h2>
             <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">LearnWorlds had engagement data but no easy way to pull it into a report staff could actually use.</p>
+            <p class="wc-headline">Some school decisions mean working through long state rules one step at a time, like whether a student should be tested for English language support, or whether they're on track to graduate.</p>
           </div>
           <div class="wc-mid">
             <span class="wc-label">What I built</span>
-            <p class="wc-text">A reporting tool that pulls LearnWorlds engagement data via API and writes it into a structured Google Sheet — course completions, progress by user, and activity over time — formatted so program staff can filter and analyze without knowing how the API works.</p>
+            <p class="wc-text">Online tools that walk people through it. One asks questions and guides staff through identifying English language learners. The other checks a student's credits and exams against New York's graduation requirements and shows what's missing.</p>
           </div>
           <div class="wc-bot">
             <span class="wc-label">The result</span>
-            <p class="wc-result-text">Staff can pull engagement reports on demand instead of waiting on someone to run them.</p>
-          </div>
-        </article>
-
-        <!-- Card 15: old card-15 — Google Sheets CMS -->
-        <article class="work-card">
-          <div class="wc-top">
-            <span class="cs-platform">WordPress · Google Sheets</span>
-            <span class="wc-situation-label">The situation</span>
-            <p class="wc-headline">A WordPress site needed to stay updated with content that non-technical staff managed. Giving them WordPress access wasn't the right answer.</p>
-          </div>
-          <div class="wc-mid">
-            <span class="wc-label">What I built</span>
-            <p class="wc-text">A Google Sheets CMS: staff update a shared spreadsheet, and a scheduled Apps Script reads it and pushes the changes to WordPress via the REST API. No CMS login required, no training on a new interface — the sheet is the source of truth.</p>
-          </div>
-          <div class="wc-bot">
-            <span class="wc-label">The result</span>
-            <p class="wc-result-text">Non-technical staff can update site content from a tool they already use every day.</p>
+            <p class="wc-result-text">Staff can work through a complicated process step by step, without having to know every rule first.</p>
           </div>
         </article>
 
