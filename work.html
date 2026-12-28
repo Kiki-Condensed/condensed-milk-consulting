@@ -279,6 +279,12 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
 }
+
+/* phones: name on top, menu links underneath */
+@media (max-width: 640px) {
+  .nav-inner { flex-wrap: wrap; justify-content: center; row-gap: 0.6rem; }
+  .nav-right { gap: 1rem; }
+}
 </style>
 </head>
 <body>
@@ -292,7 +298,7 @@ footer { border-top: 1.5px solid var(--border); padding-block: 1.5rem; }
     </a>
     <div class="nav-right">
       <a href="/condensed-milk-consulting/about.html" class="nav-link">About Me</a>
-      <a href="/condensed-milk-consulting/work.html" class="nav-link active">Work</a>
+      <a href="/condensed-milk-consulting/work.html" class="nav-link active">My Work</a>
       <a href="/condensed-milk-consulting/#contact" class="nav-cta">Let's talk ✦</a>
     </div>
   </div>
